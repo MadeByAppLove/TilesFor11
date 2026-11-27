@@ -5,26 +5,13 @@
 
 ## Requirements:
 
-- Windows 8.1 x86, x64 or ARM
+- Windows 11 x64
 
-## What is MetroScreenshot?
-MetroScreenshot is a native Metro (AppX) application designed for Windows 8.1 that allows you to easily capture and save screenshots of your favorite Metro apps, games, and the Start screen.
+## What is TilesFor11?
+TilesFor11 brings Windows 10 22H2 Live Tiles to Windows 11 but instead of living in the Start menu, they sit right on your desktop like Windows 7 gadgets. You can freely move, resize, and arrange them however you like. The app also features a user friendly launcher built with WinUI3 to seamlessly match the Windows 11 design, making it easy to add new Live Tiles or customize existing ones.
 
-## Latest Update:
-Version: 1.1.0.0
-Update name: Quality of Life Update
-
-**What's new?**
-Wide tile support.
-Live Tile showing the total number of screenshots captured with MetroScreenshot.
-Ability to automatically copy screenshots to the clipboard.
-Video tutorial removed.
-New Charms bar options: Settings, Help, and Join our Discord server!
-Option to change the default screenshot file format between PNG and JPG.
-Toggle to show or hide the crop button after taking a screenshot.
-Toggle to show or hide notifications after saving a screenshot.
-Toggle to turn off the screenshot counter badge on the Live Tile.
-Ability to crop or rotate the image before saving.
-Recent screenshots displayed directly on the MetroScreenshot Live Tile.
+## Latest Version:
+Version: 26U1
+Release date: November 27, 2026
 
 -Made by: AppLove (Little Shark)
