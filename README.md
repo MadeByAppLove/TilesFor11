@@ -1,7 +1,7 @@
 
 # TilesFor11
 
-![Preview](Home.png "Home page")
+![Preview](Tiles.png "Live tiles on the desktop")
 
 ## Requirements:
 
